@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SI MOVIE - Pemesanan Tiket</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="nav">
+    <div class="nav-left">
+      <img src="Screenshot 2025-11-07 110941.png" alt="Logo" class="logo">
+      <h2 class="brand">SI MOVIE</h2>
+    </div>
+    <div class="nav-right">
+      <ul>
+        <li><a href="#beranda" onclick="showPage('beranda')">HOME</a></li>
+        <li><a href="#detail" onclick="showPage('detail')">DETAIL</a></li>
+        <li><a href="#booking" onclick="showPage('booking')">ORDER</a></li>
+        <li><a href="#riwayat" onclick="showPage('riwayat')">RIWAYAT</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="beranda" class="page active">
+    <div class="main-content">
+      <div class="poster">
+        <img src="Dilan 1990.jpg" alt="Poster Dilan 1990">
+      </div>
+      <div class="info">
+        <h1>Dilan 1990</h1>
+        <p>Film romantis remaja yang menceritakan kisah cinta antara Dilan dan Milea diBandung tahun 1990.</p>
+        <button class="btn-detail" onclick="showPage('detail')">Lihat Detail</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="detail" class="page">
+    <div class="detail-container">
+      <img src="Dilan 1990.jpg" alt="Poster Dilan" class="poster-detail">
+      <div class="info">
+        <h1>Dilan 1990</h1>
+        <p><strong>Durasi:</strong> 1 jam 50 menit</p>
+        <p><strong>Rating:</strong> 9.5/10</p>
+        <p class="sinopsis">
+          Film Dilan 1990 berlatar di Bandung pada tahun 1990 dan menceritakan kisah cinta dua remaja SMA, Milea Adnan Hussain dan Dilan, seorang murid yang cerdas, unik, dan terkenal sebagai anggota geng motor.
+          Namun, kisah cinta mereka juga diuji oleh perbedaan karakter, pandangan hidup, serta masa depan yang belum pasti. Film ini menggambarkan perjalanan cinta pertama yang polos, hangat, dan penuh nostalgia.
+        </p>
+        <button class="btn-pesan" onclick="showPage('booking')">Pesan Tiket</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking" class="page">
+    <div class="booking-container">
+      <h2>Pemesanan Tiket</h2>
+      <form id="bookingForm">
+        <label for="jenisKursi">Jenis Kursi</label>
+        <select id="jenisKursi" required>
+          <option value="reguler">Reguler - Rp 50.000</option>
+          <option value="vip">VIP - Rp 75.000</option>
+        </select>
+
+        <label for="jumlahTiket">Jumlah Tiket</label>
+        <input type="number" id="jumlahTiket" min="1" value="1" required>
+
+        <label for="metodePembayaran">Metode Pembayaran</label>
+        <select id="metodePembayaran" required>
+          <option value="Transfer Bank">Transfer Bank</option>
+          <option value="OVO">OVO</option>
+          <option value="GoPay">GoPay</option>
+          <option value="Cash">Cash</option>
+        </select>
+
+        <p class="info-slot">Sisa Slot Tiket: <span id="sisaSlot">0</span></p>
+        <p class="total-harga">Total Harga: <span id="totalHarga">Rp 0</span></p>
+
+        <button type="submit" class="btn">Pesan Sekarang</button>
+      </form>
+      <div id="notif" class="notif"></div>
+    </div>
+  </section>
+
+  <section id="struk" class="page">
+    <div class="booking-container">
+      <h2>Struk Pemesanan</h2>
+      <div id="strukContent"></div>
+      <button class="btn" onclick="showPage('beranda')">Kembali ke Beranda</button>
+    </div>
+  </section>
+
+  <section id="riwayat" class="page">
+    <div class="booking-container">
+      <h2>Riwayat Pemesanan</h2>
+      <div id="riwayatContent"></div>
+      <button class="btn" onclick="showPage('beranda')">Kembali ke Beranda</button>
+    </div>
+  </section>
+
+  <footer>
+  &copy; 2025 | BAIQ SALVANEZA ZULAEKA.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
